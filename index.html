@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet">
+    
+</head>
+<body>
+
+    <img src="flower1.png" class="scroll-flower flower-left">
+    <img src="flower2.png" class="scroll-flower flower-right">
+        <div class="parallax-bg">
+            
+        <div class="constellation-wrap">
+        <canvas id="constellation"></canvas>
+        </div>
+
+        <div class="constellation-wrap bottom-right">
+        <canvas id="constellation2"></canvas>
+        </div>
+
+        <div class="mountains back"></div>
+        <div class="mountains middle"></div>
+        <div class="mountains front"></div>
+        </div>
+
+        <div class="ambient">
+        <canvas id="particles"></canvas>
+
+        <div class="glow glow1"></div>
+        <div class="glow glow2"></div>
+        <div class="glow glow3"></div>
+
+        </div>
+            <header>
+            <a href="#" class="logo"><span>Rachel Dai</span></a>
+
+            <ul class="nav-links">
+                <li>
+                    <a href="#about">Home</a></li>
+                    
+                <li>
+                    <a href="#skills">Skills</a></li>
+                <li>
+                    <a href="#experience">Experience</a></li>
+                <li>
+                    <a href="#projects">Projects</a></li>
+                
+                <li>
+                    <a href="#awards">Awards</a></li>
+            </ul>
+
+            <i class="fa-solid fa-bars" id="menu-icon"></i>
+            <a href="https://bitter-dew-390.linkyhost.com/">
+                <button class="visit-btn">Resume</button> <!-- RESUME!!!! INSTEAD OF GITHUB LINK CHANGE -->
+            </a>
+        </header>
+
+        <section id = "about" class="about">
+            <div class="about-container">
+
+                <div class="hero-orb">
+                <div class="orb-ring ring1"></div>
+                <div class="orb-ring ring2"></div>
+                <div class="orb-ring ring3"></div>
+                </div>
+
+                <img src="image.gif" alt="">
+                <div class="info-box">
+                    <div class="text">
+                        <h3 id="typing-small"></h3>
+                        <h1 id="typing-big"></h1>
+                        <span>Software Engineer</span>
+                        <p>I'm a passionate student interested in software development, robotics, and artificial intelligence.</p>
+                    </div>
+
+                    <div class="buttons">
+                        <a href="#contact" class="btn">Contact me!</a>
+                    </div>
+
+                    <div class="socials">
+
+                        <a href="https://www.linkedin.com/in/rachel-dai-a505122b8" class="social-btn">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+
+                        <a href="https://github.com/racheld816" class="social-btn">
+                            <i class="fa-brands fa-github"></i>
+                            <span>Github</span>
+                        </a>
+
+                        <a href="mailto:racheldai816@gmail.com" class="social-btn">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>Email</span>
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <div class="quote-section">
+            <p id="quote" onclick="newQuote()">Click for a quote</p>
+        </div>
+
+        <section id="skills" class="skills fade-section">
+            <h2 class="section-title">Skills</h2>
+
+            <div class="skills-container">
+
+                <div class="skill-box">
+                    <i class="fa-solid fa-code"></i>
+                    <h3>Languages</h3>
+
+                    <div class="skill-tags">
+                        <span>C/C++</span>
+                        <span>Java</span>
+                        <span>Python</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Wolfram Language</span>
+                    </div>
+                </div>
+
+                <div class="skill-box">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    <h3>Tools</h3>
+
+                    <div class="skill-tags">
+                        <span>Git</span>
+                        <span>VS Code</span>
+                        <span>GitHub</span>
+                        <span>Canva</span>
+                        <span>OpenCV</span>
+                        <span>React.js</span>
+                    </div>
+                </div>
+
+                <div class="skill-box">
+                    <i class="fa-solid fa-robot"></i>
+                    <h3>Robotics</h3>
+
+                    <div class="skill-tags">
+                        <span>PID Control</span>
+                        <span>Sensor Integration</span>
+                        <span>State-Based Coding</span>
+                        <span>Vision-based Navigation</span>
+                        <span>WPILib</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="experience" class="experience fade-section">
+        
+            <h2 class="section-title">Experience</h2>
+            
+            <div class ="experience-info">
+
+                <div class="experience-grid">
+
+                    <div class="grid-card">
+                        <i class="fa-solid fa-atom"></i>
+                        <span>Summer Researcher</span>
+                        <h2>@ Wolfram Technologies</h2>
+                        <h3>[Incoming] June 2026</h3>
+                        <p>
+                            Selected for a prestigious research opportunity with Wolfram Technologies, mentored by Stephen Wolfram, to conduct original research using <b>Wolfram Language</b>.
+                        </p>
+                    </div>
+
+                    <div class="grid-card">
+                        <i class="fa-solid fa-laptop"></i>
+                        <span>Software Engineering Intern</span>
+                        <h2>@ STEM-E NoteSage</h2>
+                        <h3>April 2026 - July 2026</h3>
+                        <p>
+                            Developed frontend components and website features using <b>HTML, CSS, and JavaScript</b> for an AI-powered student note platform aimed at improving note organization, studying efficiency, and lecture comprehension. Worked alongside team of developers in a collaborative open-source style team.
+                        </p>
+                    </div>
+
+                    <div class="grid-card">
+                        <i class="fa-solid fa-robot"></i>
+                        <span>Software Development Lead</span>
+                        <h2>@ FIRST Robotics Team 4308</h2>
+                        <h3>Sep 2025 - Present</h3>
+                        <p>
+                            Directed robot software development for an 80-member FIRST Robotics team, engineering autonomous and teleoperated systems with <b>Java, OOP, PID control, and hardware integration</b>. Led collaborative Git workflows and subsystem architecture across software and electrical teams, helping secure 3 consecutive provincial qualifications.                        </p>
+
+                    </div>
+
+                    <div class="grid-card">
+                        <i class="fa-solid fa-code"></i>
+                        <span>Web Developer</span>
+                        <h2>@ hack::peel</h2>
+                        <h3>Sep 2024 - Sep 2025</h3>
+                        <p>
+                            Worked on front-end implementation and UI design using <b>HTML, CSS, and JavaScript</b>. Co-organized regional hackathon hosting 100+ participants annually while contributing to the design and development of the event website.
+                        </p>     
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects fade-section">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-info">
+                <div class="projects-grid">
+                <div class="projects-card">
+                    <img src="project1.png" alt="">
+                    <h3>NoteSage App</h3>
+                    <p>Built an AI-powered study platform that generates notes, summaries, and personalized learning resources from class materials.</p>
+                </div>
+
+                <div class="projects-card">
+                    <video autoplay muted loop playsinline>
+                        <source src="robot.mp4" type="video/mp4">
+                    </video>
+                    <h3>REBUILT Robot</h3>
+                    <p>Engineered autonomous and teleoperated robot systems using Java, PID control, and hardware-software integration for FRC competition.</p>
+                </div>
+            </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="awards" class="awards fade-section">
+            <h2 class="section-title">Awards</h2>
+            <div class="awards-info">
+                <div class="awards-panel">
+                    <div class="award-filters">
+                        <button data-filter="coding" class="active">Competitive Programming / Robotics</button>
+                        <button data-filter="math">Business</button>
+                    </div>
+                    <div class="awards-grid">
+                        <div class="awards-card coding">
+                            <i class="fa-solid fa-award"></i>
+                            <h3>European Girls Olympiad Team Canada Training Camp</h3>
+                            <p>Top 10 female competitive programmers out of 7,000+ participants of the CCC. Earned Bronze medal at the national level using C++.</p>
+                        </div>
+
+                        <div class="awards-card coding">
+                            <i class="fa-solid fa-award"></i>
+                            <h3>Canadian Computing Competition</h3>
+                            <p>3x CCC Distinction (2500+), 1x CCC Honor Roll (top 0.08% of 6000+).</p>
+                        </div>
+
+                        <div class="awards-card math">
+                            <i class="fa-solid fa-award"></i>
+                            <h3>Canada British Parliamentary Nationals</h3>
+                            <p>Represented Ontario at the national level, earning semi-finals.</p>
+                        </div>
+
+                        <div class="awards-card math">
+                            <i class="fa-solid fa-award"></i>
+                            <h3>DECA Accessories and Apparel Marketing</h3>
+                            <p>Top 20 at Provincial Championships multiple choice exam, Silver medal at Regionals.</p>
+                        </div>
+
+                        <div class="awards-card coding">
+                            <i class="fa-solid fa-award"></i>
+                            <h3>FIRST Robotics</h3>
+                            <p>Champions @uWaterloo ON District	Event	2026</p>
+                            <p>Engineering	Inspiration	Award	@McMaster	ON	District</p>
+                            <p>3rd	Place	@Humber	Polytechnic	ON	District	Event	2025.</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact fade-section">
+            <div class="contact-container">
+                <h2 class="section-title">Let's Connect!</h2>
+                <div class="contact-header">
+                    <p>Open to internships, projects, and collaboration opportunities.</p>
+                </div>
+
+                <div class="contact-panel">
+
+                    <div class="contact-image">
+                        <img src="CIW.jpg" alt="">
+                    </div>
+
+                    <div class="contact-content">
+
+                        <div class="contact-text">
+                            <h3>Reach out</h3>
+                            <p>Contact me through any platform below.</p>
+                        </div>
+
+                        <div class="contact-links">
+                            <a href="mailto:racheldai816@gmail.com" class="contact-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>Email</span>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/rachel-dai-a505122b8" class="contact-item">
+                                <i class="fa-brands fa-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+
+                            <a href="https://github.com/racheld816" class="contact-item">
+                                <i class="fa-brands fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <script src="script.js"></script>
+
+</body>
+</html>
